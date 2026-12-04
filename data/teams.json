@@ -1,0 +1,2034 @@
+{
+  "teams": [
+    {
+      "id": "solar_smashers",
+      "name": "Solar Smashers",
+      "players": [
+        {
+          "player_id": 101,
+          "name": "Kade Voss",
+          "hp": 53,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 53,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 23,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 102,
+          "name": "Brakka Holt",
+          "hp": 60,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 60,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 25,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 103,
+          "name": "Rhea Sable",
+          "hp": 67,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 67,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 27,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 104,
+          "name": "Jax Mercer",
+          "hp": 49,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 49,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 29,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 105,
+          "name": "Nix Calder",
+          "hp": 56,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 56,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 31,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 106,
+          "name": "Sol Vek",
+          "hp": 63,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 63,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 33,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 107,
+          "name": "Iris Pyre",
+          "hp": 70,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 70,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 35,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 108,
+          "name": "Talon Rusk",
+          "hp": 52,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 52,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 21,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          101
+        ],
+        "MIDFIELD": [
+          103,
+          104
+        ],
+        "ATTACK": [
+          106,
+          107
+        ]
+      }
+    },
+    {
+      "id": "neon_reapers",
+      "name": "Neon Reapers",
+      "players": [
+        {
+          "player_id": 201,
+          "name": "Vera Static",
+          "hp": 58,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 58,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 26,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 202,
+          "name": "Hex Harrow",
+          "hp": 65,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 65,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 28,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 203,
+          "name": "Nova Wraith",
+          "hp": 72,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 72,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 30,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 204,
+          "name": "Axel Noct",
+          "hp": 54,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 54,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 32,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 205,
+          "name": "Rin Echo",
+          "hp": 61,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 61,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 34,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 206,
+          "name": "Zero Vane",
+          "hp": 68,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 68,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 20,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 207,
+          "name": "Kira Pulse",
+          "hp": 50,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 50,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 22,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 208,
+          "name": "Shade Knox",
+          "hp": 57,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 57,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 24,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          201
+        ],
+        "MIDFIELD": [
+          203,
+          204
+        ],
+        "ATTACK": [
+          206,
+          207
+        ]
+      }
+    },
+    {
+      "id": "iron_vultures",
+      "name": "Iron Vultures",
+      "players": [
+        {
+          "player_id": 301,
+          "name": "Grimm Rivet",
+          "hp": 63,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 63,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 29,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 302,
+          "name": "Otto Scrap",
+          "hp": 70,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 70,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 31,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 303,
+          "name": "Mara Flint",
+          "hp": 52,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 52,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 33,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 304,
+          "name": "Dax Rust",
+          "hp": 59,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 59,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 35,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 305,
+          "name": "Rook Fen",
+          "hp": 66,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 66,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 21,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 306,
+          "name": "Vex Talon",
+          "hp": 48,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 48,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 23,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 307,
+          "name": "Ada Steel",
+          "hp": 55,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 55,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 25,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 308,
+          "name": "Karn Oxide",
+          "hp": 62,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 62,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 27,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          301
+        ],
+        "MIDFIELD": [
+          303,
+          304
+        ],
+        "ATTACK": [
+          306,
+          307
+        ]
+      }
+    },
+    {
+      "id": "chrome_jackals",
+      "name": "Chrome Jackals",
+      "players": [
+        {
+          "player_id": 401,
+          "name": "Cipher Mako",
+          "hp": 68,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 68,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 32,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 402,
+          "name": "Bolt Kreel",
+          "hp": 50,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 50,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 34,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 403,
+          "name": "Nyra Chrome",
+          "hp": 57,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 57,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 20,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 404,
+          "name": "Rex Alloy",
+          "hp": 64,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 64,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 22,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 405,
+          "name": "Tess Vector",
+          "hp": 71,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 71,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 24,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 406,
+          "name": "Hawk Stryker",
+          "hp": 53,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 53,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 26,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 407,
+          "name": "Lena Hex",
+          "hp": 60,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 60,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 28,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 408,
+          "name": "Dray Coil",
+          "hp": 67,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 67,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 30,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          401
+        ],
+        "MIDFIELD": [
+          403,
+          404
+        ],
+        "ATTACK": [
+          406,
+          407
+        ]
+      }
+    },
+    {
+      "id": "toxic_saints",
+      "name": "Toxic Saints",
+      "players": [
+        {
+          "player_id": 501,
+          "name": "Saint Viper",
+          "hp": 48,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 48,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 35,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 502,
+          "name": "Gage Morrow",
+          "hp": 55,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 55,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 21,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 503,
+          "name": "Zara Venom",
+          "hp": 62,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 62,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 23,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 504,
+          "name": "Brix Haze",
+          "hp": 69,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 69,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 25,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 505,
+          "name": "Milo Plague",
+          "hp": 51,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 51,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 27,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 506,
+          "name": "Cora Fume",
+          "hp": 58,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 58,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 29,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 507,
+          "name": "Ash Nettle",
+          "hp": 65,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 65,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 31,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 508,
+          "name": "Vala Rot",
+          "hp": 72,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 72,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 33,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          501
+        ],
+        "MIDFIELD": [
+          503,
+          504
+        ],
+        "ATTACK": [
+          506,
+          507
+        ]
+      }
+    },
+    {
+      "id": "plasma_butchers",
+      "name": "Plasma Butchers",
+      "players": [
+        {
+          "player_id": 601,
+          "name": "Gore Helix",
+          "hp": 53,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 53,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 22,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 602,
+          "name": "Mace Fury",
+          "hp": 60,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 60,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 24,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 603,
+          "name": "Sera Torch",
+          "hp": 67,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 67,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 26,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 604,
+          "name": "Duke Brand",
+          "hp": 49,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 49,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 28,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 605,
+          "name": "Vik Inferno",
+          "hp": 56,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 56,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 30,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 606,
+          "name": "Raze Kobalt",
+          "hp": 63,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 63,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 32,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 607,
+          "name": "Mina Scorch",
+          "hp": 70,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 70,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 34,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 608,
+          "name": "Borg Cutter",
+          "hp": 52,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 52,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 20,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          601
+        ],
+        "MIDFIELD": [
+          603,
+          604
+        ],
+        "ATTACK": [
+          606,
+          607
+        ]
+      }
+    },
+    {
+      "id": "void_hounds",
+      "name": "Void Hounds",
+      "players": [
+        {
+          "player_id": 701,
+          "name": "Orin Abyss",
+          "hp": 58,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 58,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 25,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 702,
+          "name": "Kell Drift",
+          "hp": 65,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 65,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 27,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 703,
+          "name": "Lyra Void",
+          "hp": 72,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 72,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 29,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 704,
+          "name": "Noah Umbra",
+          "hp": 54,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 54,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 31,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 705,
+          "name": "Vega Rift",
+          "hp": 61,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 61,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 33,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 706,
+          "name": "Zed Hollow",
+          "hp": 68,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 68,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 35,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 707,
+          "name": "Tara Eclipse",
+          "hp": 50,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 50,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 21,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 708,
+          "name": "Finn Gloom",
+          "hp": 57,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 57,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 23,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          701
+        ],
+        "MIDFIELD": [
+          703,
+          704
+        ],
+        "ATTACK": [
+          706,
+          707
+        ]
+      }
+    },
+    {
+      "id": "rustborn_raiders",
+      "name": "Rustborn Raiders",
+      "players": [
+        {
+          "player_id": 801,
+          "name": "Dreg Anvil",
+          "hp": 63,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 63,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 28,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 802,
+          "name": "Knox Soot",
+          "hp": 70,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 70,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 30,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 803,
+          "name": "Pax Cinder",
+          "hp": 52,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 52,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 32,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 804,
+          "name": "Riva Grit",
+          "hp": 59,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 59,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 34,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 805,
+          "name": "Jorn Wrench",
+          "hp": 66,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 66,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 20,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 806,
+          "name": "Uma Forge",
+          "hp": 48,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 48,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 22,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 807,
+          "name": "Vann Shard",
+          "hp": 55,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 55,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 24,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 808,
+          "name": "Edda Grime",
+          "hp": 62,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 62,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 26,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          801
+        ],
+        "MIDFIELD": [
+          803,
+          804
+        ],
+        "ATTACK": [
+          806,
+          807
+        ]
+      }
+    },
+    {
+      "id": "blackout_syndicate",
+      "name": "Blackout Syndicate",
+      "players": [
+        {
+          "player_id": 901,
+          "name": "Silas Black",
+          "hp": 68,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 68,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 31,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 902,
+          "name": "Viktor Null",
+          "hp": 50,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 50,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 33,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 903,
+          "name": "Eden Cipher",
+          "hp": 57,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 57,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 35,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 904,
+          "name": "Cain Obsidian",
+          "hp": 64,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 64,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 21,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 905,
+          "name": "Mira Lock",
+          "hp": 71,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 71,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 23,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 906,
+          "name": "Arden Slate",
+          "hp": 53,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 53,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 25,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 907,
+          "name": "Nox Ledger",
+          "hp": 60,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 60,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 27,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 908,
+          "name": "Dahlia Vice",
+          "hp": 67,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 67,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 29,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          901
+        ],
+        "MIDFIELD": [
+          903,
+          904
+        ],
+        "ATTACK": [
+          906,
+          907
+        ]
+      }
+    },
+    {
+      "id": "circuit_breakers",
+      "name": "Circuit Breakers",
+      "players": [
+        {
+          "player_id": 1001,
+          "name": "Tori Byte",
+          "hp": 48,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 48,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 34,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 1002,
+          "name": "Darin Flux",
+          "hp": 55,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 55,
+          "level": 1,
+          "position": "DEFENSE",
+          "age": 20,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 1003,
+          "name": "Echo Watts",
+          "hp": 62,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 62,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 22,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 1004,
+          "name": "Nero Spark",
+          "hp": 69,
+          "xp": 0,
+          "basic_strength": 6,
+          "basic_max_hp": 69,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 24,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 1005,
+          "name": "Kali Node",
+          "hp": 51,
+          "xp": 0,
+          "basic_strength": 4,
+          "basic_max_hp": 51,
+          "level": 1,
+          "position": "MIDFIELD",
+          "age": 26,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 1006,
+          "name": "Rex Circuit",
+          "hp": 58,
+          "xp": 0,
+          "basic_strength": 2,
+          "basic_max_hp": 58,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 28,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 1007,
+          "name": "Sia Amp",
+          "hp": 65,
+          "xp": 0,
+          "basic_strength": 5,
+          "basic_max_hp": 65,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 30,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        },
+        {
+          "player_id": 1008,
+          "name": "Finn Switch",
+          "hp": 72,
+          "xp": 0,
+          "basic_strength": 3,
+          "basic_max_hp": 72,
+          "level": 1,
+          "position": "ATTACK",
+          "age": 32,
+          "career_stats": {
+            "match_wins": 0,
+            "match_losses": 0,
+            "match_draws": 0,
+            "goal_hits": 0,
+            "goal_misses": 0,
+            "duels_won": 0,
+            "duels_lost": 0,
+            "ko_inflicted": 0,
+            "ko_received": 0
+          },
+          "implants": []
+        }
+      ],
+      "formation": {
+        "DEFENSE": [
+          1001
+        ],
+        "MIDFIELD": [
+          1003,
+          1004
+        ],
+        "ATTACK": [
+          1006,
+          1007
+        ]
+      }
+    }
+  ]
+}

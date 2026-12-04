@@ -1,11 +1,46 @@
+from domain.fixture import Fixture
 from domain.player import Player
+from domain.season import Season
 from domain.team import Team
 from domain.zones import Zone
 from engine import match_processor
 from domain.match import Match
 from domain.career_stats import CareerStats
 import config.implants as implants
+import json
 
+with open("data/teams.json", "r", encoding="utf-8") as file:
+    data = json.load(file)
+
+team_list = []
+
+for t in data["teams"]:
+       new_team = Team(t["name"])
+       for p in t["players"]:
+              player = Player(
+                            50,
+                            0,
+                            p["name"],
+                            p["basic_strength"],
+                            p["player_id"],
+                            p["basic_max_hp"],
+                            p["level"],
+                            p["position"],
+                            p["age"],
+                            CareerStats()
+              )
+              new_team.add_player_to_team(player)
+       team_list.append(new_team)
+
+#for t in team_list:
+#    for p in t.players:
+#        print(p.name, p.player_id)
+
+season = Season()
+
+f1 = Fixture(team_list[0], team_list[1])
+
+exit()
 team_a = Team(
     "Solar Smashers",
 )
