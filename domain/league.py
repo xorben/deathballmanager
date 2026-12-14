@@ -2,7 +2,6 @@ from domain.season import Season
 from domain.team import Team
 class League:
     def __init__(self):
-        self.season_year = 2149
         self.season_dict = {}
         self.team_list = []
 

@@ -8,6 +8,9 @@ than five players or unoccupied zones; only the upper limit is enforced.
 """
 
 import itertools
+from collections import Counter
+from datetime import date, timedelta
+
 import pytest
 
 import engine.duel as duel_engine
@@ -28,6 +31,7 @@ from engine.match_engine import (
     select_random_player_in_zone, select_midfield_player,
 )
 from engine.midfield_result import MidfieldResult
+from engine.season_generator import generate_season
 from i18n.message_key import MessageKey
 
 # Central test constructor: keeps the original V0.1 test arguments readable
@@ -2218,3 +2222,110 @@ def test_fulltime_event(monkeypatch):
     )
 
 
+# ============================================================================
+# SEASON GENERATOR TESTS (10 teams / 18 matchdays / 90 fixtures)
+# ============================================================================
+
+@pytest.fixture
+def season_setup():
+    """Use ten distinct Team instances without mutating their original order."""
+    teams = [Team(f"Team {number}") for number in range(1, 11)]
+    original_order = teams.copy()
+    season = generate_season(teams)
+    return teams, original_order, season
+
+
+def test_season_has_18_matchdays(season_setup):
+    teams, original_order, season = season_setup
+    assert len(season.match_day_list) == 18
+
+
+def test_season_has_90_fixtures(season_setup):
+    teams, original_order, season = season_setup
+    fixture_count = sum(
+        len(matchday.fixture_list)
+        for matchday in season.match_day_list
+    )
+    assert fixture_count == 90
+
+
+def test_each_matchday_has_5_fixtures(season_setup):
+    teams, original_order, season = season_setup
+    for matchday in season.match_day_list:
+        assert len(matchday.fixture_list) == 5
+
+
+def test_each_team_plays_once_per_matchday(season_setup):
+    teams, original_order, season = season_setup
+    for matchday in season.match_day_list:
+        participating_teams = []
+        for fixture in matchday.fixture_list:
+            participating_teams.append(fixture.team_a)
+            participating_teams.append(fixture.team_b)
+        assert len(participating_teams) == 10
+        assert len(set(participating_teams)) == 10
+        assert set(participating_teams) == set(teams)
+
+
+def test_each_team_plays_18_matches(season_setup):
+    teams, original_order, season = season_setup
+    matches_per_team = Counter()
+    for matchday in season.match_day_list:
+        for fixture in matchday.fixture_list:
+            matches_per_team[fixture.team_a] += 1
+            matches_per_team[fixture.team_b] += 1
+    for team in teams:
+        assert matches_per_team[team] == 18
+
+
+def test_each_team_pair_meets_twice(season_setup):
+    teams, original_order, season = season_setup
+    pair_counts = Counter()
+    for matchday in season.match_day_list:
+        for fixture in matchday.fixture_list:
+            pair = frozenset((fixture.team_a, fixture.team_b))
+            pair_counts[pair] += 1
+    assert len(pair_counts) == 45
+    assert all(count == 2 for count in pair_counts.values())
+
+
+def test_each_pair_has_reversed_team_order(season_setup):
+    teams, original_order, season = season_setup
+    pairings = set()
+    for matchday in season.match_day_list:
+        for fixture in matchday.fixture_list:
+            pairings.add((fixture.team_a, fixture.team_b))
+    for team_a, team_b in pairings:
+        assert (team_b, team_a) in pairings
+
+
+def test_matchdays_are_one_week_apart(season_setup):
+    teams, original_order, season = season_setup
+    matchdays = season.match_day_list
+    for index in range(1, len(matchdays)):
+        difference = (
+            matchdays[index].match_day_date
+            - matchdays[index - 1].match_day_date
+        )
+        assert difference == timedelta(days=7)
+
+
+def test_season_generator_does_not_change_team_order(season_setup):
+    teams, original_order, season = season_setup
+    assert teams == original_order
+
+
+def test_fixtures_reference_original_teams(season_setup):
+    teams, original_order, season = season_setup
+    for matchday in season.match_day_list:
+        for fixture in matchday.fixture_list:
+            assert any(fixture.team_a is team for team in teams)
+            assert any(fixture.team_b is team for team in teams)
+            assert fixture.team_a is not fixture.team_b
+
+
+def test_all_fixtures_start_unplayed(season_setup):
+    teams, original_order, season = season_setup
+    for matchday in season.match_day_list:
+        for fixture in matchday.fixture_list:
+            assert fixture.played is False

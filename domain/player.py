@@ -15,7 +15,6 @@ class Player:
                  position: Zone,
                  age: int,
                  career_stats: CareerStats
-
     ):
         self.player_id = player_id
         self.hp = hp
@@ -46,6 +45,7 @@ class Player:
             if implant.modifiers.get(Attribute.MAX_HP):
                 effective_max_hp += implant.modifiers.get(Attribute.MAX_HP)
         return effective_max_hp
+
 
     @property
     def implants(self) -> tuple[Implant, ...]:
