@@ -14,3 +14,8 @@ class League:
     def add_new_team(self, team: Team) -> None:
         if team not in self.team_list:
             self.team_list.append(team)
+
+
+    def add_team_list(self, team_list: list[Team]) -> None:
+        if len(self.team_list) == 0:
+            self.team_list = team_list.copy()
