@@ -1,10 +1,12 @@
 from domain.season import Season
 from domain.team import Team
+import config.settings as settings
+
 class League:
     def __init__(self):
         self.season_dict = {}
         self.team_list = []
-
+        self.season_year = settings.START_YEAR
 
     def add_new_season(self, season: Season) -> None:
         self.season_year += 1

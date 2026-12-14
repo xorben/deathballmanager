@@ -4,4 +4,5 @@ class Fixture:
         self.team_a = team_a
         self.team_b = team_b
         self.played = False
-
+        self.team_a_score = 0
+        self.team_b_score = 0
