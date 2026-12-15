@@ -27,6 +27,7 @@ The current development phase focuses on the application core and domain model. 
 - Reproducible builds and deployments
 - Infrastructure and operational automation
 - Continuous technical improvement
+- Keep up the coding skill
 
 ## Technology Stack
 
@@ -34,7 +35,7 @@ The current development phase focuses on the application core and domain model. 
 
 - Python
 - pytest
-- Git and GitHub
+- Git
 - Linux
 
 ### Planned
@@ -119,13 +120,3 @@ pip install -r requirements.txt
 ```bash
 python -m pytest
 ```
-
-## Motivation
-
-As a professional Software Engineer with a background in platform automation, database engineering, and Unix infrastructure, I use this project to further develop my expertise in modern software engineering and cloud-native technologies.
-
-The project emphasizes practical implementation, continuous learning, and the integration of application development with infrastructure and operational engineering.
-
-## Engineering Philosophy
-
-> Maintainable code. Reliable systems. Automation. Continuous learning.
