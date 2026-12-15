@@ -4,7 +4,6 @@ from engine.match_engine import is_team_eliminated, process_play
 from engine import dice
 from i18n.message_key import MessageKey
 from i18n.messages_en import messages
-from time import sleep
 from config import rules
 
 def process_match(match) -> None:
@@ -51,7 +50,6 @@ def process_match(match) -> None:
                 match.add_event(
                     MessageKey.HALFTIME
                 )
-                sleep(2)
         elif is_team_a_eliminated != is_team_b_eliminated:
             c += 1
             print(messages[MessageKey.MINUTE_ACTION].format(minute=minute, action_number=c))

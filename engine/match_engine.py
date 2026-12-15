@@ -1,6 +1,5 @@
 from random import choice
 from typing import Literal
-from time import sleep
 import engine.dice as dice
 import engine.duel as duel
 
@@ -118,7 +117,6 @@ def process_attack(attacker: Player, defending_team:Team, attacking_team: Team, 
             MessageKey.ATTACK_ZONE,
             attacker=attacker.name
         )
-        sleep(1)
         d_result = process_zone_attack(attacker, defending_team, Zone.DEFENSE)
         if d_result is not None:
             defender = d_result.defender
@@ -134,7 +132,6 @@ def process_attack(attacker: Player, defending_team:Team, attacking_team: Team, 
                 MessageKey.DEFENSE_EMPTY,
                 attacker=attacker.name
             )
-        sleep(1)
         last_field = Zone.ATTACK
         if d_result is not None and d_result.winner == attacker:
             gained_xp += d_result.gained_xp
@@ -266,7 +263,6 @@ def process_play(match: Match) -> tuple[
         player_a=mf_result.ball_carrier.name,
         player_b=mf_result.defeated_player.name
     )
-    sleep(1)
     attacking_team = mf_result.winning_team
     if attacking_team == team_a:
         defending_team = team_b

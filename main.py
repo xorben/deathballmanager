@@ -33,3 +33,5 @@ for y, s in league.season_dict.items():
                 f.team_a_score = f.team_a.score
                 f.team_b_score = f.team_b.score
                 f.played = True
+
+# Create League Table
