@@ -29,9 +29,11 @@ for y, s in league.season_dict.items():
                 f.team_b.score = 0
                 print(y, f.team_a.name, f.team_b.name)
                 match = Match(f.team_a, f.team_b)
+                f.match = match
                 match_processor.process_match(match)
                 f.team_a_score = f.team_a.score
                 f.team_b_score = f.team_b.score
                 f.played = True
 
 # Create League Table
+
