@@ -2,7 +2,7 @@ from domain.zones import Zone
 from domain.player import Player
 class Team:
     def __init__(self, name: str, score: int = 0) -> None:
-        self.name = name
+        self.name: str = name
         self.players = []
         self.score = score
         self.formation = {

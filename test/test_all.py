@@ -18,6 +18,9 @@ import engine.match_engine as match_engine
 import engine.match_processor as match_processor
 from config import rules, implants
 from domain.career_stats import CareerStats
+from domain.fixture import Fixture
+from domain.league_table import LeagueTable
+from domain.matchday import MatchDay
 from domain.match import Match
 from domain.player import Player as RealPlayer
 from domain.player_action import PlayerAction
@@ -1078,11 +1081,6 @@ def test_empty_defense_reaches_goal_attempt(monkeypatch):
         lambda attacker: False
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     result = match_engine.process_attack(
         attacker,
@@ -1120,11 +1118,6 @@ def test_defender_win_stops_attack(monkeypatch):
         lambda attacker, defending_team, zone: duel_result
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     result = match_engine.process_attack(
         attacker,
@@ -1168,11 +1161,6 @@ def test_attacker_win_reaches_goal_attempt(monkeypatch):
         lambda attacker: False
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     result = match_engine.process_attack(
         attacker,
@@ -1210,11 +1198,6 @@ def test_attack_result_stopped(monkeypatch):
         lambda attacker, defending_team, zone: duel_result
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     result = match_engine.process_attack(
         attacker,
@@ -1252,11 +1235,6 @@ def test_attack_result_defender(monkeypatch):
         lambda attacker, defending_team, zone: duel_result
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     result = match_engine.process_attack(
         attacker,
@@ -1294,11 +1272,6 @@ def test_attack_last_field_attack_when_stopped(monkeypatch):
         lambda attacker, defending_team, zone: duel_result
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     result = match_engine.process_attack(
         attacker,
@@ -1330,11 +1303,6 @@ def test_attack_last_field_goal_on_attempt(monkeypatch):
         lambda attacker: False
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     result = match_engine.process_attack(
         attacker,
@@ -1366,11 +1334,6 @@ def test_goal_increases_score(monkeypatch):
         lambda attacker: True
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_engine.process_attack(
         attacker,
@@ -1402,11 +1365,6 @@ def test_goal_awards_xp(monkeypatch):
         lambda attacker: True
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_engine.process_attack(
         attacker,
@@ -1438,11 +1396,6 @@ def test_missed_goal_does_not_change_score(monkeypatch):
         lambda attacker: False
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_engine.process_attack(
         attacker,
@@ -1474,11 +1427,6 @@ def test_attack_result_points_scored(monkeypatch):
         lambda attacker: True
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     result = match_engine.process_attack(
         attacker,
@@ -1516,11 +1464,6 @@ def test_attack_stopped_event(monkeypatch):
         lambda attacker, defending_team, zone: duel_result
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_engine.process_attack(
         attacker,
@@ -1674,11 +1617,6 @@ def test_pass_event(monkeypatch):
         lambda attacker, defending_team, attacking_team, match: None
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_engine.process_play(match)
 
@@ -1712,11 +1650,6 @@ def test_goal_event(monkeypatch):
         lambda attacker: True
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_engine.process_attack(
         attacker,
@@ -1751,11 +1684,6 @@ def test_goal_missed_event(monkeypatch):
         lambda attacker: False
     )
 
-    monkeypatch.setattr(
-        match_engine,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_engine.process_attack(
         attacker,
@@ -1816,11 +1744,6 @@ def test_match_ends_normally(monkeypatch):
         lambda: 0
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -1846,11 +1769,6 @@ def test_match_draw(monkeypatch):
         lambda: 0
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -1882,11 +1800,6 @@ def test_match_team_a_wins_by_score(monkeypatch):
         lambda: 0
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -1913,11 +1826,6 @@ def test_match_team_b_wins_by_score(monkeypatch):
         lambda: 0
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -1947,11 +1855,6 @@ def test_match_ends_on_elimination(monkeypatch):
         test_process_play
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -1990,11 +1893,6 @@ def test_elimination_in_minute_60(monkeypatch):
         test_process_play
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -2019,11 +1917,6 @@ def test_elimination_score_is_adjusted(monkeypatch):
 
     match = Match(team_a, team_b)
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -2044,11 +1937,6 @@ def test_existing_larger_lead_is_preserved(monkeypatch):
 
     match = Match(team_a, team_b)
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -2076,11 +1964,6 @@ def test_match_winner_gets_match_win_xp(monkeypatch):
         lambda: 0
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -2100,7 +1983,6 @@ def test_bench_player_gets_no_match_win_xp(monkeypatch):
 
     match = Match(team_a, team_b)
     monkeypatch.setattr(match_processor.dice, "roll_1d10", lambda: 0)
-    monkeypatch.setattr(match_processor, "sleep", lambda seconds: None)
 
     match_processor.process_match(match)
 
@@ -2127,11 +2009,6 @@ def test_loser_gets_no_match_win_xp(monkeypatch):
         lambda: 0
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -2148,11 +2025,6 @@ def test_team_eliminated_event(monkeypatch):
 
     match = Match(team_a, team_b)
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -2178,11 +2050,6 @@ def test_halftime_event(monkeypatch):
         lambda: 0
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -2208,11 +2075,6 @@ def test_fulltime_event(monkeypatch):
         lambda: 0
     )
 
-    monkeypatch.setattr(
-        match_processor,
-        "sleep",
-        lambda seconds: None
-    )
 
     match_processor.process_match(match)
 
@@ -2329,3 +2191,241 @@ def test_all_fixtures_start_unplayed(season_setup):
     for matchday in season.match_day_list:
         for fixture in matchday.fixture_list:
             assert fixture.played is False
+
+
+# ============================================================================
+# LEAGUE TABLE TESTS (league_table.py)
+# ============================================================================
+
+
+def make_table_fixture(
+    team_a: Team,
+    team_b: Team,
+    score_a: int | None = None,
+    score_b: int | None = None,
+    *,
+    played: bool = True,
+) -> Fixture:
+    """Prepare a match result without executing the match engine."""
+    fixture = Fixture(team_a, team_b)
+    fixture.team_a_score = score_a
+    fixture.team_b_score = score_b
+    fixture.played = played
+    return fixture
+
+
+def add_table_matchday(
+    table: LeagueTable,
+    match_date: date,
+    fixtures: list[Fixture],
+) -> MatchDay:
+    """Register a matchday using the existing domain methods."""
+    matchday = MatchDay(match_date)
+    for fixture in fixtures:
+        matchday.add_new_fixture(fixture)
+    table.add_match_day(matchday)
+    return matchday
+
+
+def test_league_table_initially_empty():
+    table = LeagueTable()
+
+    assert table.results == {}
+    assert table.table == {}
+    assert all(value == 0 for value in table.dict_template.values())
+    assert table.get_current_league_table_sorted() == {}
+
+
+def test_league_table_stores_matchday_under_its_date():
+    table = LeagueTable()
+    team_a = Team("Solar Smashers")
+    team_b = Team("Neon Reapers")
+    fixture = make_table_fixture(team_a, team_b, 2, 1)
+    day = add_table_matchday(table, date(2185, 1, 8), [fixture])
+
+    assert list(table.results) == [date(2185, 1, 8)]
+    assert table.results[date(2185, 1, 8)] is day.fixture_list
+    assert table.results[date(2185, 1, 8)][0] is fixture
+
+
+def test_league_table_ignores_second_matchday_with_same_date():
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    first = make_table_fixture(a, b, 1, 0)
+    second = make_table_fixture(a, b, 0, 1)
+    add_table_matchday(table, date(2185, 1, 8), [first])
+    add_table_matchday(table, date(2185, 1, 8), [second])
+
+    assert len(table.results) == 1
+    assert table.results[date(2185, 1, 8)] == [first]
+
+
+def test_league_table_stores_multiple_matchdays():
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 2, 0)])
+    add_table_matchday(table, date(2185, 1, 15), [make_table_fixture(a, b, 0, 1)])
+
+    assert set(table.results) == {date(2185, 1, 8), date(2185, 1, 15)}
+
+
+def test_league_table_ignores_unplayed_fixtures():
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    add_table_matchday(table, date(2185, 1, 8), [
+        make_table_fixture(a, b, played=False),
+    ])
+
+    table.generate_current_league_table()
+
+    assert table.table == {}
+
+
+def test_league_table_home_win_updates_both_teams():
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 3, 1)])
+
+    table.generate_current_league_table()
+
+    assert table.table[a] == {
+        "played": 1, "wins": 1, "losses": 0, "draws": 0,
+        "goals_for": 3, "goals_against": 1, "points": rules.LeaguePoints.WIN,
+    }
+    assert table.table[b] == {
+        "played": 1, "wins": 0, "losses": 1, "draws": 0,
+        "goals_for": 1, "goals_against": 3, "points": rules.LeaguePoints.LOSS,
+    }
+
+
+def test_league_table_away_win_reverses_goals_correctly():
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 1, 4)])
+
+    table.generate_current_league_table()
+
+    assert table.table[a] == {
+        "played": 1, "wins": 0, "losses": 1, "draws": 0,
+        "goals_for": 1, "goals_against": 4, "points": rules.LeaguePoints.LOSS,
+    }
+    assert table.table[b] == {
+        "played": 1, "wins": 1, "losses": 0, "draws": 0,
+        "goals_for": 4, "goals_against": 1, "points": rules.LeaguePoints.WIN,
+    }
+
+
+def test_league_table_draw_awards_points_to_both_teams():
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 2, 2)])
+
+    table.generate_current_league_table()
+
+    for team in (a, b):
+        assert table.table[team] == {
+            "played": 1, "wins": 0, "losses": 0, "draws": 1,
+            "goals_for": 2, "goals_against": 2, "points": rules.LeaguePoints.DRAW,
+        }
+
+
+def test_league_table_zero_zero_is_a_draw():
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 0, 0)])
+
+    table.generate_current_league_table()
+
+    assert table.table[a]["draws"] == 1
+    assert table.table[b]["draws"] == 1
+    assert table.table[a]["points"] == rules.LeaguePoints.DRAW
+    assert table.table[b]["points"] == rules.LeaguePoints.DRAW
+    assert table.table[a]["goals_for"] == 0
+    assert table.table[b]["goals_against"] == 0
+
+
+def test_league_table_aggregates_results_across_matchdays():
+    table = LeagueTable()
+    a, b, c = Team("A"), Team("B"), Team("C")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 2, 0)])
+    add_table_matchday(table, date(2185, 1, 15), [make_table_fixture(c, a, 3, 1)])
+    add_table_matchday(table, date(2185, 1, 22), [make_table_fixture(b, c, 1, 1)])
+
+    table.generate_current_league_table()
+
+    assert table.table[a] == {
+        "played": 2, "wins": 1, "losses": 1, "draws": 0,
+        "goals_for": 3, "goals_against": 3, "points": rules.LeaguePoints.WIN,
+    }
+    assert table.table[b] == {
+        "played": 2, "wins": 0, "losses": 1, "draws": 1,
+        "goals_for": 1, "goals_against": 3, "points": rules.LeaguePoints.DRAW,
+    }
+    assert table.table[c] == {
+        "played": 2, "wins": 1, "losses": 0, "draws": 1,
+        "goals_for": 4, "goals_against": 2,
+        "points": rules.LeaguePoints.WIN + rules.LeaguePoints.DRAW,
+    }
+    assert sum(stats["played"] for stats in table.table.values()) == 6
+    assert sum(stats["goals_for"] for stats in table.table.values()) == 8
+    assert sum(stats["goals_against"] for stats in table.table.values()) == 8
+
+
+def test_league_table_teams_have_independent_stat_dictionaries():
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 3, 1)])
+
+    table.generate_current_league_table()
+
+    assert table.table[a] is not table.table[b]
+    table.table[a]["goals_for"] = 999
+    assert table.table[b]["goals_for"] == 1
+
+
+def test_league_table_does_not_mutate_stat_template():
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 3, 1)])
+
+    table.generate_current_league_table()
+
+    assert all(value == 0 for value in table.dict_template.values())
+
+
+def test_league_table_sorted_by_points_descending():
+    table = LeagueTable()
+    a, b, c = Team("A"), Team("B"), Team("C")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 2, 0)])
+    add_table_matchday(table, date(2185, 1, 15), [make_table_fixture(a, c, 1, 0)])
+    add_table_matchday(table, date(2185, 1, 22), [make_table_fixture(b, c, 1, 0)])
+
+    table.generate_current_league_table()
+    sorted_table = table.get_current_league_table_sorted()
+
+    assert list(sorted_table.keys()) == [a, b, c]
+    assert [stats["points"] for stats in sorted_table.values()] == [6, 3, 0]
+
+
+def test_league_table_recalculation_does_not_count_matches_twice():
+    """Regression: rebuilding a table must not accumulate the same fixtures."""
+    table = LeagueTable()
+    a = Team("A")
+    b = Team("B")
+    add_table_matchday(table, date(2185, 1, 8), [make_table_fixture(a, b, 2, 1)])
+
+    table.generate_current_league_table()
+    first = {team: stats.copy() for team, stats in table.table.items()}
+
+    table.generate_current_league_table()
+
+    assert table.table == first
